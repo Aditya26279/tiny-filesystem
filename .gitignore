@@ -1,0 +1,5 @@
+# Executable built by make
+/tinyfs
+
+# Mount directory used in the README demo
+/mountpoint/
